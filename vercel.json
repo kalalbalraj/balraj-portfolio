@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/balraj-portfolio/(.*)",
+      "destination": "/$1"
+    }
+  ]
+}
