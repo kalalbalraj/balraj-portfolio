@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dev/
+Disallow: /qa/
+
+Sitemap: https://balrajkalal.dev/sitemap-index.xml

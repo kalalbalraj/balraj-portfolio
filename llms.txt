@@ -1,0 +1,13 @@
+# Balraj Kalal, Full Stack Developer
+
+Portfolio website of Balraj Kalal, a Full Stack Developer based in Bengaluru, India.
+
+## Contents
+
+- About, skills, projects and experience on a single page
+- Resume download: /Balraj-Kalal-Resume.pdf
+
+## Contact
+
+- Email: kalalbalraj46@gmail.com
+- LinkedIn: https://www.linkedin.com/in/balraj-kalal2002
